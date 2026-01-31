@@ -1,0 +1,9 @@
+{
+  "name": "ui-design",
+  "description": "AI-driven UI design workflow: research reference images, gather feedback, generate HTML+Tailwind mockups, preview in browser, and iterate until the design is finalized.",
+  "version": "0.1.0",
+  "author": {
+    "name": "m1zyuk1"
+  },
+  "repository": "https://github.com/m1zyuk1/ui-design-plugin"
+}
